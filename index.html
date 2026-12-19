@@ -1,12 +1,251 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DSABTIAGO EARPHONES</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA ACOUSTICS — Sonido Esculpido en Silencio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-   <h1>DSABTIAGO EARPHONES</h1>
+  <!-- Capas ambientales CSS -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navegación -->
+  <header class="topbar">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>AURA ACOUSTICS</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#modelos">Modelos</a>
+      <a href="#ingenieria">Ingeniería</a>
+      <a href="#experiencia">Experiencia</a>
+    </nav>
+
+    <a
+      class="btn-wa-nav"
+      href="https://wa.me/584128262248?text=Hola%2C%20quiero%20asesor%C3%ADa%20sobre%20los%20aud%C3%ADfonos%20Aura%20Acoustics."
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      WhatsApp
+    </a>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Edición Acústica 2026 · Sin fricción</p>
+        <h1 class="hero-title">
+          El silencio es el <span class="text-gradient">lienzo</span>.
+          <br />Tu música, la obra.
+        </h1>
+        <p class="hero-subtitle">
+          Audífonos de referencia calibrados a mano. No vendemos en carrito automatizado:
+          habla directo con nuestro equipo por WhatsApp para elegir tu firma sonora.
+        </p>
+
+        <div class="hero-actions">
+          <a
+            class="btn-primary"
+            href="https://wa.me/584128262248?text=Hola%2C%20quiero%20consultar%20disponibilidad%20y%20precios%20de%20Aura%20Acoustics."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Consultar por WhatsApp
+          </a>
+          <a class="btn-ghost" href="#modelos">Explorar modelos</a>
+        </div>
+
+        <!-- Ecualizador CSS animado -->
+        <div class="eq-box" aria-hidden="true">
+          <span class="eq-label">MONITOREO ACTIVO · 24-BIT / 96KHZ</span>
+          <div class="eq-bars">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Escultura visual CSS de audífono -->
+      <div class="hero-visual" aria-label="Representación artística de audífonos Aura X1">
+        <div class="halo-ring halo-outer"></div>
+        <div class="halo-ring halo-inner"></div>
+        <div class="headset-rig">
+          <div class="headband"></div>
+          <div class="earcup earcup-left">
+            <div class="driver-cone"></div>
+          </div>
+          <div class="earcup earcup-right">
+            <div class="driver-cone"></div>
+          </div>
+          <div class="floating-badge badge-anc">-48 dB ANC</div>
+          <div class="floating-badge badge-bat">60h Batería</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo con filtros 100% CSS (:checked + :has) -->
+    <section id="modelos" class="section catalog-section">
+      <div class="section-head">
+        <p class="eyebrow">Catálogo curado</p>
+        <h2>Elige tu arquitectura sonora</h2>
+      </div>
+
+      <div class="filter-system">
+        <input type="radio" name="filtro" id="f-todos" checked />
+        <input type="radio" name="filtro" id="f-over" />
+        <input type="radio" name="filtro" id="f-studio" />
+        <input type="radio" name="filtro" id="f-buds" />
+
+        <div class="filter-tabs" role="tablist" aria-label="Filtrar audífonos">
+          <label for="f-todos" class="tab">Todos</label>
+          <label for="f-over" class="tab">Over-Ear ANC</label>
+          <label for="f-studio" class="tab">Estudio Abierto</label>
+          <label for="f-buds" class="tab">In-Ear</label>
+        </div>
+
+        <div class="cards-grid">
+          <article class="model-card" data-cat="over">
+            <div class="card-inner">
+              <span class="tag">Flagship</span>
+              <h3>AURA X1 Obsidian</h3>
+              <p>Aluminio CNC, cancelación adaptativa de 4 micrófonos y almohadillas de proteína vegetal.</p>
+              <ul class="specs">
+                <li>Driver 45 mm Berilio</li>
+                <li>60 h autonomía</li>
+                <li>Lossless USB-C &amp; BT</li>
+              </ul>
+              <a
+                class="card-wa"
+                href="https://wa.me/584128262248?text=Hola%2C%20me%20interesa%20el%20modelo%20AURA%20X1%20Obsidian."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pedir info por WhatsApp →
+              </a>
+            </div>
+          </article>
+
+          <article class="model-card" data-cat="studio">
+            <div class="card-inner">
+              <span class="tag tag-cyan">Referencia</span>
+              <h3>AURA S9 Open-Stage</h3>
+              <p>Escenario sonoro holográfico sin compresión para mezcla, masterización y escucha pura.</p>
+              <ul class="specs">
+                <li>Respuesta 4 Hz – 48 kHz</li>
+                <li>Chasis magnesio 265 g</li>
+                <li>Cable trenzado balanceado</li>
+              </ul>
+              <a
+                class="card-wa"
+                href="https://wa.me/584128262248?text=Hola%2C%20me%20interesa%20el%20modelo%20AURA%20S9%20Open-Stage."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pedir info por WhatsApp →
+              </a>
+            </div>
+          </article>
+
+          <article class="model-card" data-cat="buds">
+            <div class="card-inner">
+              <span class="tag tag-violet">Ultraligero</span>
+              <h3>AURA Air Pulse</h3>
+              <p>Ajuste ergonómico de presión cero con audio espacial de baja latencia para todo el día.</p>
+              <ul class="specs">
+                <li>Doble armadura balanceada</li>
+                <li>IPX5 resistencia</li>
+                <li>36 h con estuche</li>
+              </ul>
+              <a
+                class="card-wa"
+                href="https://wa.me/584128262248?text=Hola%2C%20me%20interesa%20el%20modelo%20AURA%20Air%20Pulse."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pedir info por WhatsApp →
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ingeniería -->
+    <section id="ingenieria" class="section engineering-section">
+      <div class="section-head">
+        <p class="eyebrow">Detalles que se sienten</p>
+        <h2>Ingeniería sin compromisos</h2>
+      </div>
+
+      <div class="pillars">
+        <div class="pillar">
+          <span class="pillar-num">01</span>
+          <h3>Cámara acústica asimétrica</h3>
+          <p>Elimina ondas estacionarias internas para que cada instrumento ocupe su lugar exacto.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar-num">02</span>
+          <h3>Bisagras silenciosas de titanio</h3>
+          <p>Probadas para tensar con suavidad sin crujidos ni puntos de presión en la coronilla.</p>
+        </div>
+        <div class="pillar">
+          <span class="pillar-num">03</span>
+          <h3>Atención humana directa</h3>
+          <p>Te asesoramos por WhatsApp sobre impedancia, ajustes y entrega según tu ciudad.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section id="experiencia" class="section cta-banner">
+      <div class="cta-box">
+        <p class="eyebrow">Trato directo</p>
+        <h2>¿Listo para escuchar la diferencia?</h2>
+        <p>Escríbenos por WhatsApp y recibe ficha técnica, disponibilidad actual y recomendación personalizada.</p>
+        <a
+          class="btn-primary btn-lg"
+          href="https://wa.me/584128262248?text=Hola%2C%20quiero%20hablar%20con%20un%20asesor%20de%20Aura%20Acoustics."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Abrir chat en WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>AURA ACOUSTICS · Landing conceptual HTML + CSS puro</p>
+    <a href="https://wa.me/584128262248" target="_blank" rel="noopener noreferrer">Contacto WhatsApp</a>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp con onda CSS -->
+  <a
+    class="wa-float"
+    href="https://wa.me/584128262248?text=Hola%2C%20vengo%20desde%20la%20web%20de%20Aura%20Acoustics."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chatear por WhatsApp"
+  >
+    <span class="wa-pulse" aria-hidden="true"></span>
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+      <path
+        fill="currentColor"
+        d="M16 3C8.82 3 3 8.62 3 15.54c0 2.75.92 5.3 2.48 7.36L4 29l6.3-1.63A13.1 13.1 0 0 0 16 28.08c7.18 0 13-5.62 13-12.54S23.18 3 16 3zm7.56 17.83c-.32.89-1.85 1.7-2.55 1.8-.65.1-1.48.14-2.39-.15-.55-.17-1.26-.41-2.17-.8-3.82-1.62-6.31-5.37-6.5-5.62-.19-.25-1.55-2.03-1.55-3.87 0-1.84.98-2.74 1.33-3.12.35-.38.76-.47 1.01-.47.25 0 .5.01.72.02.23.01.54-.09.85.64.32.75 1.08 2.59 1.18 2.78.1.19.16.41.03.66-.13.25-.19.4-.38.62-.19.22-.4.49-.57.66-.19.19-.39.4-.17.78.22.38.99 1.61 2.13 2.6 1.46 1.28 2.69 1.68 3.07 1.87.38.19.6.16.82-.1.22-.25.95-1.09 1.2-1.46.25-.38.51-.31.86-.19.35.13 2.22 1.03 2.6 1.22.38.19.63.28.73.44.1.16.1.92-.22 1.81z"
+      />
+    </svg>
+  </a>
 </body>
 </html>
